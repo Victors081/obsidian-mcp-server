@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.env
+.env.local
+*.tmp.*
+.vscode/
+.idea/
+config.json
+
+# Claude AI development files
+.claude/

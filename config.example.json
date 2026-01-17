@@ -1,0 +1,51 @@
+{
+  "defaultVaultPath": "/Users/yourname/Documents/Obsidian",
+  "vaults": {
+    "Personal": "PersonalVault",
+    "Work": "WorkVault"
+  },
+  "security": {
+    "allowedVaultPaths": [
+      "/Users/yourname/Documents/Obsidian",
+      "/Users/yourname/Dropbox/Obsidian"
+    ],
+    "allowedHosts": ["127.0.0.1", "localhost"],
+    "allowedPortRange": [27000, 28000],
+    "rateLimit": {
+      "global": {
+        "requestsPerMinute": 100,
+        "burstSize": 20
+      },
+      "perVault": {
+        "requestsPerMinute": 50
+      },
+      "perOperation": {
+        "read": {
+          "requestsPerMinute": 100
+        },
+        "write": {
+          "requestsPerMinute": 30
+        },
+        "command": {
+          "requestsPerMinute": 10
+        }
+      }
+    },
+    "cacheTtlMs": 300000
+  },
+  "features": {
+    "autoDiscoverVaults": true,
+    "cacheEnabled": true,
+    "watchForChanges": true,
+    "maxFileSizeMb": 10,
+    "fileLocking": {
+      "enabled": true,
+      "timeout": 5000,
+      "cleanupInterval": 60000
+    }
+  },
+  "logging": {
+    "level": "info",
+    "sanitizeSensitive": true
+  }
+}
